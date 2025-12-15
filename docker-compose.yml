@@ -1,0 +1,13 @@
+version: '3.9'
+
+services:
+  ejbca:
+    image: keyfactor/ejbca-ce
+    container_name: ejbca_ca
+    hostname: ejbca.local
+    ports:
+      - '8080:8080'
+      - '8443:8443'
+    environment:
+      TLS_SETUP_ENABLED: 'true'
+    restart: unless-stopped

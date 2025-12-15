@@ -1,0 +1,21 @@
+# --- Certificates & secrets ---
+*.p12
+*.pfx
+*.jks
+*.key
+*.pem
+*.crt
+*.csr
+
+# --- Environment ---
+.env
+
+# --- Docker ---
+**/data/
+**/volumes/
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
